@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="110" alt="St. Catherine FC crest"></p>
+
 # St. Catherine FC Website
 
 Official website for St. Catherine Football Club, Eraviputhenthurai - a historic football club established in 1953.
